@@ -3,7 +3,7 @@
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Observability-Integrations-Marketplace/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Observability-Integrations-Marketplace?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Observability-Integrations-Marketplace/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Observability-Integrations-Marketplace?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -72,25 +72,25 @@ The global observability and IT integration marketplace sector is estimated at *
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Grafana (open source plugin catalog)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (open source plugin catalog)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   **Open-source visualization platform** with a plugin catalog—data sources, panels, and apps. **300+ plugins** built by Grafana Labs, partners, and the community—**community and open-source plugins remain a core part** of the ecosystem. **Best for**: teams wanting to extend Grafana with free data sources, panels, or apps—with a commercial path available if needed.
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
   **CNCF-graduated monitoring system & time-series database** with a massive ecosystem of **official and community exporters** for databases, hardware, messaging systems, and cloud APIs. **Best for**: cloud-native metrics collection and alerting with zero vendor lock-in.
 
-- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub_Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
   **CNCF-graduated distributed tracing platform** supporting OpenTelemetry, Zipkin, and OpenTracing integrations for end-to-end microservices observability. **Best for**: teams needing open-source distributed tracing and root-cause latency analysis.
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   **High-performance, Rust-based observability data pipeline** with built-in sources, transforms, and sinks for routing logs and metrics to any marketplace or storage backend. **Best for**: teams building fast, unified telemetry pipelines.
 
-- **[Fluentd](https://github.com/fluent/fluentd)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluentd?style=social&color=white)](https://github.com/fluent/fluentd/stargazers)  
+- **[Fluentd](https://github.com/fluent/fluentd)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluentd?style=social&color=white)](https://github.com/fluent/fluentd/stargazers)  
   **CNCF-graduated unified logging layer** with **500+ community plugins** connecting data sources and outputs across cloud and on-prem stacks. **Best for**: flexible log aggregation and routing across heterogeneous environments.
 
-- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   **Lightweight, CNCF-graduated log and metrics processor/forwarder** with ~100 built-in plugins optimized for edge, containers, and Kubernetes. **Best for**: high-throughput, low-footprint telemetry forwarding.
 
-- **[OpenTelemetry Collector Receivers](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
+- **[OpenTelemetry Collector Receivers](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
   **100+ open-source receivers** for collecting telemetry from databases, cloud services, and infrastructure—the raw material that many marketplace integrations wrap. **Maintenance caveat**: components marked ⚠️ are **unmaintained**—no active codeowners; may not receive updates or bug fixes. **Best for**: teams building custom observability pipelines wanting open-source receivers with no vendor lock-in.
 
 
